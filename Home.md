@@ -3,6 +3,6 @@
 ## Содержание 
 
 <ol>
- <li><a href="wiki/GitHub-introduction">Как я перестал бояться и полюбил GitHub</a></li>
+ <li><a href="GitHub-introduction">Как я перестал бояться и полюбил GitHub</a></li>
  <li><a>Продолжение следует...</a></li>
 </ol>
